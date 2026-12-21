@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Winos Store</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Tahoma, Arial;
+    background: linear-gradient(
+        #65c5ff,
+        #d8f4ff,
+        #ffffff
+    );
+    min-height: 100vh;
+}
+
+header {
+    background: linear-gradient(#227ac4, #83d9ff);
+    color: white;
+    padding: 25px;
+    text-shadow: 1px 1px 3px #145080;
+}
+
+nav {
+    background: #d4efff;
+    padding: 15px;
+}
+
+nav a {
+    margin-right: 20px;
+    color: #155da0;
+    font-weight: bold;
+}
+
+main {
+    padding: 25px;
+}
+
+.app {
+    background: linear-gradient(
+        #ffffff,
+        #c5eaff
+    );
+    border: 1px solid #4b9bd4;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 15px 0;
+    max-width: 450px;
+    box-shadow: 0 4px 12px #8cb9d0;
+}
+
+button {
+    background: linear-gradient(
+        #b9f5ff,
+        #278cd1
+    );
+    border: 1px solid #1365a0;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Winos Store</h1>
+<p>Discover a world of applications!</p>
+</header>
+
+<nav>
+<a href="#apps">Applications</a>
+<a href="#games">Games</a>
+<a href="#wns">WNS Channels</a>
+</nav>
+
+<main>
+
+<h2 id="apps">Applications</h2>
+
+<div class="app">
+<h3>Winos Calculator</h3>
+<p>Simple calculator for Winos Venus.</p>
+<button onclick="alert('Coming soon!')">
+Download
+</button>
+</div>
+
+<div class="app">
+<h3>Winos Paint</h3>
+<p>Drawing application for Winos.</p>
+<button onclick="alert('Coming soon!')">
+Download
+</button>
+</div>
+
+<h2 id="games">Games</h2>
+<p>Games are coming soon.</p>
+
+<h2 id="wns">WNS Active Channels</h2>
+<p>Explore WNS services and channels.</p>
+
+</main>
+
+</body>
+</html>
